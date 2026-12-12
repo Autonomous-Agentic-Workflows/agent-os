@@ -1,3 +1,5 @@
+> Imported copy of [buildermethods/agent-os](https://github.com/buildermethods/agent-os) by buildermethods, kept for reference.
+
 <img width="1200" height="675" alt="Agent OS" src="https://github.com/user-attachments/assets/97ad4491-d199-4b9b-9482-ae710291dfb4" />
 
 ## Agents that build the way you would
